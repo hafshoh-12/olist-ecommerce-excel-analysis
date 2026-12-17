@@ -35,7 +35,14 @@ Excel: Power Query, Data Model (Power Pivot), DAX, PivotTables and PivotCharts, 
 - 551 excess reviews were removed (latest review kept per order).
 - 610 products had no category and were labeled "unknown"; 2 missing category translations were added manually.
 
+## Data and license
+- Source: "Brazilian E-Commerce Public Dataset by Olist", published by Olist on Kaggle: (https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+- License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- Changes made: the data was cleaned and transformed in Excel Power Query (data types, duplicate reviews removed, derived columns) and modeled in the Excel Data Model.
+- The `raw data` folder contains the original CSV files so the analysis can be reproduced. This project uses 6 of them (orders, order items, customers, products, order reviews, category translation).
+- This workbook and README are shared under the same license (CC BY-NC-SA 4.0), for non-commercial portfolio use.
+
 ## Notes
-- Data: Olist Brazilian E-Commerce dataset on Kaggle [(https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)]. License: [CC BY-NC-SA 4.0]. Used for portfolio purposes.
-- The full data is stored in the workbook's Data Model. Power Query refresh will not work on another machine because the source CSV paths are local; pivot and chart values are stored in the file.
+- The workbook stores the full data in its Data Model, so slicers, pivots and charts work without refreshing.
+- To refresh Power Query on your own machine, download the `raw data` folder and point each query's Source step to your local copy.
 - Open with desktop Excel (Microsoft 365) to use slicers and the Data Model.
